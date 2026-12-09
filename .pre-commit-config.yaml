@@ -1,23 +1,66 @@
+---
 repos:
--   repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+  - repo: local
     hooks:
-    -   id: trailing-whitespace
-    -   id: end-of-file-fixer
-    -   id: check-yaml
-        args: [--unsafe]
-
--   repo: https://github.com/gitleaks/gitleaks
-    rev: v8.30.0
-    hooks:
-    -   id: gitleaks
-        args: [--verbose]
-
--   repo: local
-    hooks:
-    -   id: mkdocs-build
+      - id: graphify-update
+        name: refresh graphify knowledge graph
+        # AST-only rebuild (no API cost) whenever anything outside
+        # graphify-out/ is staged. Installs graphify on first use.
+        entry: >-
+          sh -c 'git diff --cached --name-only
+          | grep -qv "^graphify-out/" || exit 0;
+          command -v graphify >/dev/null
+          || uv tool install graphifyy
+          || pipx install graphifyy
+          || pip install --user graphifyy
+          || exit 1;
+          graphify update . >/dev/null && git add graphify-out'
+        language: system
+        always_run: true
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: mkdocs-build
         name: mkdocs build
         entry: mkdocs build --strict
         language: system
         pass_filenames: false
         files: (docs/|mkdocs\.yml)
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+        exclude: ^graphify-out/
+      - id: end-of-file-fixer
+        exclude: ^graphify-out/
+      - id: check-yaml
+        args: [--unsafe]
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: [--maxkb=5000]
+      - id: detect-private-key
+      - id: mixed-line-ending
+        args: [--fix=lf]
+        exclude: ^graphify-out/|\.(ps1|bat|cmd)$
+      - id: check-case-conflict
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
+        args: [--verbose]
+
+  - repo: https://github.com/igorshubovych/markdownlint-cli
+    rev: v0.50.1
+    hooks:
+      - id: markdownlint
+        args: [--fix, --disable, MD013]
+        exclude: ^graphify-out/
+
+  - repo: https://github.com/adrienverge/yamllint
+    rev: v1.38.0
+    hooks:
+      - id: yamllint
+        args: [--format, parsable]

@@ -1,0 +1,428 @@
+{
+  ".github/FUNDING.yml": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.149462,
+    "ast_hash": "270562d913ad67b38d43f9e4abeb4ed9",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1494749,
+    "ast_hash": "06f52c6f2050684bebc5bb84c9d218c5",
+    "semantic_hash": ""
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1494799,
+    "ast_hash": "575c6d5507370d5a6737663457084f3d",
+    "semantic_hash": ""
+  },
+  ".github/workflows/cleanup-caches.yaml": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1494832,
+    "ast_hash": "2690b84034799b302fb3ba0c08bd8903",
+    "semantic_hash": ""
+  },
+  ".github/workflows/codeql.yaml": {
+    "mtime": 1796800053.8198516,
+    "seen": 1796800058.149486,
+    "ast_hash": "19c9a48876e1866dd1cbfd00c0a91501",
+    "semantic_hash": ""
+  },
+  ".github/workflows/dependabot-auto-merge.yml": {
+    "mtime": 1796800053.8198516,
+    "seen": 1796800058.1494887,
+    "ast_hash": "4039285095ba925ed2f18581f4199ff2",
+    "semantic_hash": ""
+  },
+  ".github/workflows/deps-review.yaml": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1494913,
+    "ast_hash": "4e7f8cf030bf8dea92ea8f87f95661c5",
+    "semantic_hash": ""
+  },
+  ".github/workflows/docs-deploy.yaml": {
+    "mtime": 1787025462.9074624,
+    "seen": 1796800058.149493,
+    "ast_hash": "91c4925d692febcf0d035827237adb6c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/gitleaks.yaml": {
+    "mtime": 1793524569.886545,
+    "seen": 1796800058.1494956,
+    "ast_hash": "748ed9a7751e5a744ca1065e237e59ed",
+    "semantic_hash": ""
+  },
+  ".github/workflows/lint-pr.yaml": {
+    "mtime": 1787025462.9074624,
+    "seen": 1796800058.1494975,
+    "ast_hash": "e4346bf223f94e1e45c8a592bfa4e75b",
+    "semantic_hash": ""
+  },
+  ".github/workflows/pre-commit-auto-update.yaml": {
+    "mtime": 1796800053.8198516,
+    "seen": 1796800058.1495,
+    "ast_hash": "b0698571f63e9b3e8fbaab46cdeaeb8d",
+    "semantic_hash": ""
+  },
+  ".github/workflows/pre-commit-ci.yaml": {
+    "mtime": 1796800053.8208518,
+    "seen": 1796800058.1495025,
+    "ast_hash": "e039cf23d1f89e7307531de1cab9998c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/release.yaml": {
+    "mtime": 1796800053.8218517,
+    "seen": 1796800058.1495051,
+    "ast_hash": "846deb215b032648833a344ab93d5a1a",
+    "semantic_hash": ""
+  },
+  ".github/workflows/stale.yaml": {
+    "mtime": 1787025462.9074624,
+    "seen": 1796800058.1495073,
+    "ast_hash": "e344adf27fc498cacf4668cdf6219808",
+    "semantic_hash": ""
+  },
+  ".github/workflows/template-repo-sync.yaml": {
+    "mtime": 1796800053.8218517,
+    "seen": 1796800058.1495094,
+    "ast_hash": "12f92a60dbdd3861c77aa7f9c3c259e1",
+    "semantic_hash": ""
+  },
+  ".github/workflows/test.yaml": {
+    "mtime": 1794018524.5620918,
+    "seen": 1796800058.1495113,
+    "ast_hash": "46c9cb29774488ad794213a8f3c92a3c",
+    "semantic_hash": ""
+  },
+  ".github/workflows/update-license.yml": {
+    "mtime": 1787025462.9074624,
+    "seen": 1796800058.1495132,
+    "ast_hash": "9c0926d7670b847999ee6ba0f30eae87",
+    "semantic_hash": ""
+  },
+  ".pre-commit-config.yaml": {
+    "mtime": 1796800058.4310467,
+    "seen": 1796800086.311998,
+    "ast_hash": "2eb6bb93640441f3e03ba4b0480d29c2",
+    "semantic_hash": ""
+  },
+  ".releaserc.json": {
+    "mtime": 1791533308.7390823,
+    "seen": 1796800058.1495173,
+    "ast_hash": "01aaaf4dd566cafd181de37628891853",
+    "semantic_hash": ""
+  },
+  ".vscode/extensions.json": {
+    "mtime": 1787025462.9074624,
+    "seen": 1796800058.1495194,
+    "ast_hash": "d73cbd01d637265b9afaea662754017a",
+    "semantic_hash": ""
+  },
+  "bin/awsp-profile.ps1": {
+    "mtime": 1791771268.672164,
+    "seen": 1796800058.1495214,
+    "ast_hash": "c899061be0b9e5168db0a09fbbf6d923",
+    "semantic_hash": ""
+  },
+  "bin/awsp.ps1": {
+    "mtime": 1794023568.1870625,
+    "seen": 1796800058.1495235,
+    "ast_hash": "39b9accb1c4ceba458fbeb7ef564f70f",
+    "semantic_hash": ""
+  },
+  "bin/awsp.sh": {
+    "mtime": 1794023568.1870625,
+    "seen": 1796800058.1495264,
+    "ast_hash": "a9dbce1cc9f8d80e4ed19e161a7b103b",
+    "semantic_hash": ""
+  },
+  "completions/awsp.bash": {
+    "mtime": 1794022978.507361,
+    "seen": 1796800058.149528,
+    "ast_hash": "13c91db30ee0912d938aaa10b2ca99f0",
+    "semantic_hash": ""
+  },
+  "completions/awsp.completion.ps1": {
+    "mtime": 1794022978.507361,
+    "seen": 1796800058.1495304,
+    "ast_hash": "0e3f32f3906b2aaf3894a184bfa32799",
+    "semantic_hash": ""
+  },
+  "install.ps1": {
+    "mtime": 1791771268.673164,
+    "seen": 1796800058.149533,
+    "ast_hash": "d259790a1a177ec5c6910cdea5ba3f91",
+    "semantic_hash": ""
+  },
+  "install.sh": {
+    "mtime": 1793524569.8955452,
+    "seen": 1796800058.1495352,
+    "ast_hash": "fce703de9808275bfe5266a2d6dc516a",
+    "semantic_hash": ""
+  },
+  "packaging/chocolatey/tools/chocolateyInstall.ps1": {
+    "mtime": 1793525191.3491886,
+    "seen": 1796800058.1495373,
+    "ast_hash": "d3311fdc713c6624aadcf6bb84ff1e8c",
+    "semantic_hash": ""
+  },
+  "packaging/chocolatey/tools/chocolateyUninstall.ps1": {
+    "mtime": 1793525191.3491886,
+    "seen": 1796800058.1495395,
+    "ast_hash": "33f00fbfd4fe4b6f9c477d5f8c0d59f9",
+    "semantic_hash": ""
+  },
+  "packaging/winget/ops4life.awsp.installer.yaml": {
+    "mtime": 1791771268.673164,
+    "seen": 1796800058.1495416,
+    "ast_hash": "eb37c535b48e25adc3d7861655672d0b",
+    "semantic_hash": ""
+  },
+  "packaging/winget/ops4life.awsp.locale.en-US.yaml": {
+    "mtime": 1791771268.673164,
+    "seen": 1796800058.149544,
+    "ast_hash": "cb85447bd76a43e0f1f5bee9ffb8260c",
+    "semantic_hash": ""
+  },
+  "packaging/winget/ops4life.awsp.yaml": {
+    "mtime": 1791771268.673164,
+    "seen": 1796800058.1495461,
+    "ast_hash": "f9b685bddaa2a6165d3dfe7616f96165",
+    "semantic_hash": ""
+  },
+  "scripts/build-release.sh": {
+    "mtime": 1791533308.7430823,
+    "seen": 1796800058.1495485,
+    "ast_hash": "ff4be176a29b439e3c63b5d8da96adaf",
+    "semantic_hash": ""
+  },
+  "scripts/build-windows-packages.ps1": {
+    "mtime": 1793525191.3491886,
+    "seen": 1796800058.149551,
+    "ast_hash": "73a51e6e460d214a1e66fb91e245f74e",
+    "semantic_hash": ""
+  },
+  "scripts/bump-tap.sh": {
+    "mtime": 1791528496.3371205,
+    "seen": 1796800058.1495528,
+    "ast_hash": "0066e956e78c549fb1754081970c633b",
+    "semantic_hash": ""
+  },
+  "scripts/preflight.sh": {
+    "mtime": 1791771268.673164,
+    "seen": 1796800058.1495552,
+    "ast_hash": "14a8570df9194115c3dec74f1ce616c9",
+    "semantic_hash": ""
+  },
+  "scripts/publish-windows-packages.ps1": {
+    "mtime": 1793525619.3281517,
+    "seen": 1796800058.1495574,
+    "ast_hash": "0999772b8efbde9207d325412e08d7c2",
+    "semantic_hash": ""
+  },
+  "tests/awsp-profile.Tests.ps1": {
+    "mtime": 1791533730.9599562,
+    "seen": 1796800058.1495595,
+    "ast_hash": "f7f1d4a708356ae6858b517ff70c625b",
+    "semantic_hash": ""
+  },
+  "tests/awsp.Tests.ps1": {
+    "mtime": 1794021967.1280124,
+    "seen": 1796800058.149562,
+    "ast_hash": "5a4a8feb47019188bdca77161c9bc03d",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/bin/aws": {
+    "mtime": 1787033340.4561949,
+    "seen": 1796800058.1495645,
+    "ast_hash": "4a00177524ff479de44c56bce3281ee0",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/mock-aws.ps1": {
+    "mtime": 1791533308.7430823,
+    "seen": 1796800058.1495667,
+    "ast_hash": "0ae90ec0620f5f3e760cad5d225da94a",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/test-helpers.ps1": {
+    "mtime": 1791533308.7430823,
+    "seen": 1796800058.149569,
+    "ast_hash": "6bd3fe6b402f8ea03c504f969ed5f890",
+    "semantic_hash": ""
+  },
+  "tests/install.Tests.ps1": {
+    "mtime": 1791533730.9599562,
+    "seen": 1796800058.1495712,
+    "ast_hash": "4a22cfb6c8978e80c46e11295d57a268",
+    "semantic_hash": ""
+  },
+  "tests/packaging.Tests.ps1": {
+    "mtime": 1793525191.3491886,
+    "seen": 1796800058.1495771,
+    "ast_hash": "97fe8958579bc5137376c6f4235ff030",
+    "semantic_hash": ""
+  },
+  ".github/CONTRIBUTING.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495793,
+    "ast_hash": "1d1434843e2aa9397f1f2ba26a22b67f",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495812,
+    "ast_hash": "1340ba3f42af53c74f15828f433afc90",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/documentation.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495836,
+    "ast_hash": "2220979243014488f419a69b84855cd2",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.149586,
+    "ast_hash": "7bbf5d13307d646123978de00ecb41ce",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/issue_template.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495879,
+    "ast_hash": "dbb47d1e50560740e6aa186119886cd0",
+    "semantic_hash": ""
+  },
+  ".github/SECURITY.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495903,
+    "ast_hash": "ac22d5ed5e6e32d9c68d8b1ae6c0d9ec",
+    "semantic_hash": ""
+  },
+  ".github/pull_request_template.md": {
+    "mtime": 1787025462.9064622,
+    "seen": 1796800058.1495924,
+    "ast_hash": "d599d5c7944bab02832e9ba935495c3a",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1794023568.1860626,
+    "seen": 1796800058.1495943,
+    "ast_hash": "f27678c84a634fd01df3e94151f9dfb9",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796800058.4060457,
+    "seen": 1796800086.3141913,
+    "ast_hash": "2aec03483d860fde098d31922b94eca6",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1794023910.388386,
+    "seen": 1796800058.1495988,
+    "ast_hash": "4ce76065148616953ab22ad1fdd12ae8",
+    "semantic_hash": ""
+  },
+  "docs/getting-started/installation.md": {
+    "mtime": 1794023910.388386,
+    "seen": 1796800058.1496012,
+    "ast_hash": "5d3a0cfe7d0eebe4670d0031cc16b6f4",
+    "semantic_hash": ""
+  },
+  "docs/getting-started/quick-start.md": {
+    "mtime": 1794022978.507361,
+    "seen": 1796800058.1496034,
+    "ast_hash": "dc92f55a9e3c880b5812e628d2105455",
+    "semantic_hash": ""
+  },
+  "docs/getting-started/usage.md": {
+    "mtime": 1794022978.507361,
+    "seen": 1796800058.1496058,
+    "ast_hash": "e04de89320ebdb7cb909f7a16d1b8c90",
+    "semantic_hash": ""
+  },
+  "docs/guides/commit-conventions.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.149608,
+    "ast_hash": "d64aa3fe497e8da6fedca253bb2e34b3",
+    "semantic_hash": ""
+  },
+  "docs/guides/contributing.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496105,
+    "ast_hash": "929d1d36e30e613a6542f8d121b35f2c",
+    "semantic_hash": ""
+  },
+  "docs/guides/security.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496124,
+    "ast_hash": "1c5c985b1b1c19c49632bf5a6655c92e",
+    "semantic_hash": ""
+  },
+  "docs/guides/workflows.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496148,
+    "ast_hash": "ea62866ed4e0c4d86dbedde87f36eafb",
+    "semantic_hash": ""
+  },
+  "docs/index.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496167,
+    "ast_hash": "599cee76c2d8491272ccadcd41f004a7",
+    "semantic_hash": ""
+  },
+  "docs/reference/changelog.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496189,
+    "ast_hash": "30b6f2e701f2ed8168fcecd34688be5e",
+    "semantic_hash": ""
+  },
+  "docs/reference/configuration.md": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496212,
+    "ast_hash": "d9ef204a53640767f8bf8b450cd01189",
+    "semantic_hash": ""
+  },
+  "docs/reference/repository-structure.md": {
+    "mtime": 1791771268.672164,
+    "seen": 1796800058.1496236,
+    "ast_hash": "cbc9c8ef326dab557148c8836e2848b1",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-10-09-windows-support.md": {
+    "mtime": 1791533308.7420824,
+    "seen": 1796800058.1496258,
+    "ast_hash": "0acf477bac862d111246e4e9923da3a3",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-10-09-windows-support-design.md": {
+    "mtime": 1791533308.7430823,
+    "seen": 1796800058.1496282,
+    "ast_hash": "0f5fe9e2d4f3df961f221a1d30d04692",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1787025462.9104626,
+    "seen": 1796800058.1496305,
+    "ast_hash": "c8c858245acc9c7e332b4479ce68f9ec",
+    "semantic_hash": ""
+  },
+  "awsp.png": {
+    "mtime": 1791517845.1944668,
+    "seen": 1796800058.1496322,
+    "ast_hash": "8dac840e29c0e461227b1b1579e073e4",
+    "semantic_hash": ""
+  },
+  "docs/assets/banner.svg": {
+    "mtime": 1791526016.9903831,
+    "seen": 1796800058.1496346,
+    "ast_hash": "f7fb4e6839d5b7c1d6612a4d3b8f776a",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1796800086.6842413,
+    "seen": 1796800091.1789517,
+    "ast_hash": "646b4181ebd2916a103b28e4842cc938",
+    "semantic_hash": ""
+  }
+}

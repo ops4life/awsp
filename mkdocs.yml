@@ -88,6 +88,7 @@ nav:
       - Commit Conventions: guides/commit-conventions.md
       - Security Policy: guides/security.md
       - GitHub Workflows: guides/workflows.md
+  - Privacy Policy: privacy.md
   - Reference:
       - Repository Structure: reference/repository-structure.md
       - Configuration: reference/configuration.md

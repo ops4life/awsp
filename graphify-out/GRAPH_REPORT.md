@@ -1,7 +1,7 @@
 # Graph Report - awsp  (2026-12-17)
 
 ## Corpus Check
-- 69 files · ~42,455 words
+- 69 files · ~42,507 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 17 file(s) not represented in the graph (top: (none) 10, .bats 2, .toml 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `84b47bce`
+- Built from commit: `41276786`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -126,7 +126,7 @@ Nodes (31): jobs, pre-commit-check, name, on, pull_request_target, push, schedul
 
 ### Community 5 - "awsp.ps1"
 Cohesion: 0.15
-Nodes (25): _awsp_autoload(), _awsp_aws_quiet(), _awsp_config_section_name(), _awsp_err(), _awsp_fetch_latest(), _awsp_home(), _awsp_is_interactive(), _awsp_list_profiles() (+17 more)
+Nodes (25): awsp(), _awsp_autoload(), _awsp_aws_quiet(), _awsp_config_section_name(), _awsp_disable_static_creds(), _awsp_err(), _awsp_fetch_latest(), _awsp_home() (+17 more)
 
 ### Community 6 - "CLAUDE.md"
 Cohesion: 0.06

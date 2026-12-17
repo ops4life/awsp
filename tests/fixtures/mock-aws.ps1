@@ -47,6 +47,7 @@ function aws {
       return
     }
     'sso' {
+      'mock-sso-url'
       $code = 0
       if ($env:MOCK_AWS_SSO_LOGIN_EXIT) { $code = [int]$env:MOCK_AWS_SSO_LOGIN_EXIT }
       if ($code -eq 0) { New-Item -ItemType File -Force -Path (Join-Path $userHome '.mock-sso-logged-in') | Out-Null }

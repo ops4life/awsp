@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/codeql.yaml": {
-    "mtime": 1796800053.8198516,
-    "seen": 1796800058.149486,
-    "ast_hash": "19c9a48876e1866dd1cbfd00c0a91501",
+    "mtime": 1797472703.6667032,
+    "seen": 1797472925.7355773,
+    "ast_hash": "b278da405ffbe76a12452506c6c286c1",
     "semantic_hash": ""
   },
   ".github/workflows/dependabot-auto-merge.yml": {
@@ -126,26 +126,26 @@
     "semantic_hash": ""
   },
   "bin/awsp.ps1": {
-    "mtime": 1797472601.566413,
-    "seen": 1797472657.5397742,
-    "ast_hash": "d8b25d44a9213d2b2a5dc1a842e1baea",
+    "mtime": 1797472920.8628287,
+    "seen": 1797472925.7360978,
+    "ast_hash": "c0659fb6ebc8462ce3147c9fc3fd69e3",
     "semantic_hash": ""
   },
   "bin/awsp.sh": {
-    "mtime": 1797472601.566413,
-    "seen": 1797472657.5397823,
+    "mtime": 1797472703.683704,
+    "seen": 1797472925.736101,
     "ast_hash": "2b26b6e87e70526a6e8cff5ea5c85b1a",
     "semantic_hash": ""
   },
   "completions/awsp.bash": {
-    "mtime": 1797472601.5674129,
-    "seen": 1797472657.5397885,
+    "mtime": 1797472703.683704,
+    "seen": 1797472925.736103,
     "ast_hash": "e75ce4edb1bd8dde8168e4000e446c51",
     "semantic_hash": ""
   },
   "completions/awsp.completion.ps1": {
-    "mtime": 1797472601.5674129,
-    "seen": 1797472657.5397952,
+    "mtime": 1797472703.684704,
+    "seen": 1797472925.736106,
     "ast_hash": "c187d95280d38c4036cefd8b1cb11920",
     "semantic_hash": ""
   },
@@ -228,9 +228,9 @@
     "semantic_hash": ""
   },
   "tests/awsp.Tests.ps1": {
-    "mtime": 1797472601.5674129,
-    "seen": 1797472657.541425,
-    "ast_hash": "0884e8fe67159dd788b0e5d21c426aaa",
+    "mtime": 1797472920.865829,
+    "seen": 1797472925.7365952,
+    "ast_hash": "0a45bed6ef66cf08c51d946f7dc02380",
     "semantic_hash": ""
   },
   "tests/fixtures/bin/aws": {
@@ -240,9 +240,9 @@
     "semantic_hash": ""
   },
   "tests/fixtures/mock-aws.ps1": {
-    "mtime": 1791533308.7430823,
-    "seen": 1796800058.1495667,
-    "ast_hash": "0ae90ec0620f5f3e760cad5d225da94a",
+    "mtime": 1797472920.865829,
+    "seen": 1797472925.7366364,
+    "ast_hash": "d4f5b29d3469b982008316ca9bdf04e2",
     "semantic_hash": ""
   },
   "tests/fixtures/test-helpers.ps1": {
@@ -318,8 +318,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797472601.566413,
-    "seen": 1797472657.543251,
+    "mtime": 1797472703.682704,
+    "seen": 1797472925.7370236,
     "ast_hash": "cd22deca090acb6a3146582618950447",
     "semantic_hash": ""
   },
@@ -336,8 +336,8 @@
     "semantic_hash": ""
   },
   "docs/getting-started/usage.md": {
-    "mtime": 1797472601.5674129,
-    "seen": 1797472657.5435648,
+    "mtime": 1797472703.684704,
+    "seen": 1797472925.7370944,
     "ast_hash": "c6d2bb8044bc49a24626d68725afa8b5",
     "semantic_hash": ""
   },

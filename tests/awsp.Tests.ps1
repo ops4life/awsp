@@ -230,6 +230,15 @@ Describe 'verify / login flow' {
     (Get-Content -LiteralPath $env:MOCK_AWS_LOG) | Should -Contain 'sso login --profile dev --use-device-code'
   }
 
+  It 'writes login output to stderr, not stdout' {
+    $err = [System.IO.StringWriter]::new()
+    $orig = [Console]::Error
+    [Console]::SetError($err)
+    try { $out = awsp dev --login --json --quiet *>&1 | Out-String } finally { [Console]::SetError($orig) }
+    $err.ToString() | Should -Match 'mock-sso-url'
+    $out | Should -Not -Match 'mock-sso-url'
+  }
+
   It '--login forces aws sso login' {
     awsp dev --login --no-verify --quiet *>&1 | Out-Null
     @(@(Get-Content -LiteralPath $env:MOCK_AWS_LOG) -match '^sso login --profile dev$').Count | Should -Be 1

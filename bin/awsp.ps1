@@ -454,7 +454,7 @@ function awsp {
     if ($deviceCode) { $loginArgs += '--use-device-code' }
     if ($forceLogin) {
       if (-not $quiet) { Write-Host "Authenticating SSO for $prof..." }
-      & aws @loginArgs | Out-Host
+      & aws @loginArgs | ForEach-Object { [Console]::Error.WriteLine($_) }
       if ($LASTEXITCODE -ne 0) {
         Write-Host 'SSO login failed.'; $global:LASTEXITCODE = 1; return
       }
@@ -462,7 +462,7 @@ function awsp {
     if ($verify -ne 'off') {
       if (-not (_awsp_aws_quiet @('sts', 'get-caller-identity'))) {
         if (-not $quiet) { Write-Host "Authenticating SSO for $prof..." }
-        & aws @loginArgs | Out-Host
+        & aws @loginArgs | ForEach-Object { [Console]::Error.WriteLine($_) }
         if ($LASTEXITCODE -ne 0) {
           Write-Host 'SSO login failed.'; $global:LASTEXITCODE = 1; return
         }

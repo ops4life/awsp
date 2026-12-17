@@ -1,17 +1,17 @@
-# Graph Report - awsp  (2026-12-09)
+# Graph Report - awsp  (2026-12-17)
 
 ## Corpus Check
-- 69 files · ~42,303 words
+- 69 files · ~42,336 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 17 file(s) not represented in the graph (top: (none) 10, .bats 2, .toml 1)
 
 ## Summary
-- 925 nodes · 949 edges · 77 communities (51 shown, 26 thin omitted)
+- 931 nodes · 955 edges · 77 communities (51 shown, 26 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `bd7f4c4f`
+- Built from commit: `e6100869`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -89,9 +89,9 @@
 3. `GitHub Actions Workflows` - 14 edges
 4. `with` - 14 edges
 5. `with` - 14 edges
-6. `hooks` - 11 edges
-7. `Usage Guide` - 11 edges
-8. `Contributing Guidelines` - 11 edges
+6. `Usage Guide` - 11 edges
+7. `Contributing Guidelines` - 11 edges
+8. `hooks` - 11 edges
 9. `with` - 11 edges
 10. `with` - 10 edges
 
@@ -161,8 +161,8 @@ Cohesion: 0.08
 Nodes (24): concurrency, cancel-in-progress, group, default, description, type, dry-run, jobs (+16 more)
 
 ### Community 14 - "with"
-Cohesion: 0.08
-Nodes (24): GITHUB_TOKEN, jobs, main, name, runs-on, steps, name, on (+16 more)
+Cohesion: 0.07
+Nodes (27): GITHUB_TOKEN, jobs, main, name, runs-on, steps, name, on (+19 more)
 
 ### Community 15 - "Usage Guide"
 Cohesion: 0.08
@@ -173,8 +173,8 @@ Cohesion: 0.16
 Nodes (17): _awsp_detect_install_type(), _awsp_disable_static_creds_startup(), _awsp_fetch_latest_version(), _awsp_get_installed_version(), _awsp_is_sso_profile_check(), _awsp_precmd_hook(), _awsp_upgrade_git(), _awsp_upgrade_release() (+9 more)
 
 ### Community 17 - "with"
-Cohesion: 0.10
-Nodes (20): jobs, pre-commit, name, on, pull_request_target, runs-on, steps, id (+12 more)
+Cohesion: 0.08
+Nodes (23): jobs, pre-commit, name, on, pull_request, permissions, contents, runs-on (+15 more)
 
 ### Community 18 - "Contributing Guidelines"
 Cohesion: 0.11

@@ -1,17 +1,17 @@
 # Graph Report - awsp  (2026-12-17)
 
 ## Corpus Check
-- 69 files · ~42,540 words
+- 70 files · ~42,939 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 17 file(s) not represented in the graph (top: (none) 10, .bats 2, .toml 1)
 
 ## Summary
-- 931 nodes · 955 edges · 77 communities (51 shown, 26 thin omitted)
+- 941 nodes · 964 edges · 80 communities (53 shown, 27 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fa34f93d`
+- Built from commit: `fb6e3d31`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -69,19 +69,22 @@
 - [1.9.0](https://github.com/ops4life/awsp/compare/v1.8.1...v1.9.0) (2026-10-09)
 - [1.2.0](https://github.com/duyluann/awsp/compare/v1.1.0...v1.2.0) (2025-12-29)
 - awsp.bash
-- [1.11.0](https://github.com/duyluann/github-repo-template/compare/v1.10.0...v1.11.0) (2025-02-28)
+- Privacy Policy
 - [1.10.0](https://github.com/ops4life/awsp/compare/v1.9.0...v1.10.0) (2026-10-09)
 - [1.13.0](https://github.com/ops4life/awsp/compare/v1.12.0...v1.13.0) (2026-10-11)
 - [1.1.0](https://github.com/duyluann/awsp/compare/v1.0.0...v1.1.0) (2025-12-29)
 - [1.1.0](https://github.com/duyluann/github-repo-template/compare/v1.0.7...v1.1.0) (2024-09-11)
 - [1.16.0](https://github.com/ops4life/awsp/compare/v1.15.0...v1.16.0) (2026-11-07)
-- [1.5.0](https://github.com/duyluann/github-repo-template/compare/v1.4.0...v1.5.0) (2024-09-22)
 - [1.6.0](https://github.com/duyluann/github-repo-template/compare/v1.5.0...v1.6.0) (2025-01-18)
-- [1.8.0](https://github.com/duyluann/github-repo-template/compare/v1.7.0...v1.8.0) (2025-01-18)
+- [1.7.0](https://github.com/duyluann/github-repo-template/compare/v1.6.0...v1.7.0) (2025-01-18)
 - [1.9.0](https://github.com/duyluann/github-repo-template/compare/v1.8.0...v1.9.0) (2025-01-18)
+- [1.16.1](https://github.com/ops4life/awsp/compare/v1.16.0...v1.16.1) (2026-12-17)
 - installation.md
 - build-release.sh
 - bump-tap.sh
+- [1.15.0](https://github.com/ops4life/awsp/compare/v1.14.0...v1.15.0) (2026-11-07)
+- [1.2.0](https://github.com/duyluann/github-repo-template/compare/v1.1.0...v1.2.0) (2024-09-11)
+- [1.4.0](https://github.com/duyluann/awsp/compare/v1.3.0...v1.4.0) (2026-01-12)
 
 ## God Nodes (most connected - your core abstractions)
 1. `awsp()` - 18 edges
@@ -93,7 +96,7 @@
 7. `Contributing Guidelines` - 11 edges
 8. `hooks` - 11 edges
 9. `with` - 11 edges
-10. `with` - 10 edges
+10. `[1.14.0](https://github.com/ops4life/awsp/compare/v1.13.8...v1.14.0) (2026-11-07)` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `_awsp_complete_words()` --calls--> `_awsp_list_profiles()`  [INFERRED]
@@ -102,7 +105,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (77 total, 26 thin omitted)
+## Communities (80 total, 27 thin omitted)
 
 ### Community 0 - "with"
 Cohesion: 0.05
@@ -181,8 +184,8 @@ Cohesion: 0.11
 Nodes (18): Code of Conduct, Code Style, Commit Message Guidelines, Commit Types, Contributing Guidelines, Contribution Workflow, Development Setup, Enforcement (+10 more)
 
 ### Community 19 - "CHANGELOG.md"
-Cohesion: 0.11
-Nodes (17): [1.10.0](https://github.com/duyluann/github-repo-template/compare/v1.9.0...v1.10.0) (2025-01-18), [1.11.0](https://github.com/ops4life/awsp/compare/v1.10.0...v1.11.0) (2026-10-09), [1.12.0](https://github.com/duyluann/github-repo-template/compare/v1.11.0...v1.12.0) (2025-08-09), [1.15.0](https://github.com/ops4life/awsp/compare/v1.14.0...v1.15.0) (2026-11-07), [1.2.0](https://github.com/duyluann/github-repo-template/compare/v1.1.0...v1.2.0) (2024-09-11), [1.4.0](https://github.com/duyluann/awsp/compare/v1.3.0...v1.4.0) (2026-01-12), [1.7.0](https://github.com/duyluann/github-repo-template/compare/v1.6.0...v1.7.0) (2025-01-18), [1.8.0](https://github.com/ops4life/awsp/compare/v1.7.0...v1.8.0) (2026-10-09) (+9 more)
+Cohesion: 0.13
+Nodes (14): [1.10.0](https://github.com/duyluann/github-repo-template/compare/v1.9.0...v1.10.0) (2025-01-18), [1.11.0](https://github.com/duyluann/github-repo-template/compare/v1.10.0...v1.11.0) (2025-02-28), [1.11.0](https://github.com/ops4life/awsp/compare/v1.10.0...v1.11.0) (2026-10-09), [1.12.0](https://github.com/duyluann/github-repo-template/compare/v1.11.0...v1.12.0) (2025-08-09), [1.5.0](https://github.com/duyluann/github-repo-template/compare/v1.4.0...v1.5.0) (2024-09-22), [1.8.0](https://github.com/duyluann/github-repo-template/compare/v1.7.0...v1.8.0) (2025-01-18), [1.8.0](https://github.com/ops4life/awsp/compare/v1.7.0...v1.8.0) (2026-10-09), Features (+6 more)
 
 ### Community 20 - "[1.14.0](https://github.com/ops4life/awsp/compare/v1.13.8...v1.14.0) (2026-11-07)"
 Cohesion: 0.11
@@ -197,8 +200,8 @@ Cohesion: 0.12
 Nodes (16): `~/.aws/config`, AWS Configuration, `~/.aws/credentials`, awsp Configuration, Configuration, `current_profile`, EditorConfig, `.editorconfig` (+8 more)
 
 ### Community 23 - "ops4life.awsp.locale.en-US.yaml"
-Cohesion: 0.12
-Nodes (16): Description, License, LicenseUrl, ManifestType, ManifestVersion, Moniker, PackageIdentifier, PackageLocale (+8 more)
+Cohesion: 0.11
+Nodes (17): Description, License, LicenseUrl, ManifestType, ManifestVersion, Moniker, PackageIdentifier, PackageLocale (+9 more)
 
 ### Community 24 - "awsp — AWS profile switcher"
 Cohesion: 0.12
@@ -308,8 +311,16 @@ Nodes (4): [1.8.1](https://github.com/ops4life/awsp/compare/v1.8.0...v1.8.1) (20
 Cohesion: 0.67
 Nodes (3): [1.2.0](https://github.com/duyluann/awsp/compare/v1.1.0...v1.2.0) (2025-12-29), Bug Fixes, Features
 
+### Community 55 - "Privacy Policy"
+Cohesion: 0.29
+Nodes (6): AWS config and credential files, Backups, Contact, Network requests, Privacy Policy, Saved profile and other local files
+
+### Community 64 - "[1.16.1](https://github.com/ops4life/awsp/compare/v1.16.0...v1.16.1) (2026-12-17)"
+Cohesion: 0.67
+Nodes (3): [1.16.1](https://github.com/ops4life/awsp/compare/v1.16.0...v1.16.1) (2026-12-17), Bug Fixes, Changelog
+
 ## Knowledge Gaps
-- **26 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **27 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_

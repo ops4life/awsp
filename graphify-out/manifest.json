@@ -126,26 +126,26 @@
     "semantic_hash": ""
   },
   "bin/awsp.ps1": {
-    "mtime": 1797475273.8205936,
-    "seen": 1797475281.5269911,
-    "ast_hash": "c0659fb6ebc8462ce3147c9fc3fd69e3",
+    "mtime": 1797492297.5500135,
+    "seen": 1797492464.532972,
+    "ast_hash": "1831ea8ef77c51ae9788f64e7fa45adb",
     "semantic_hash": ""
   },
   "bin/awsp.sh": {
-    "mtime": 1797475273.8235939,
-    "seen": 1797475281.5269954,
-    "ast_hash": "2b26b6e87e70526a6e8cff5ea5c85b1a",
+    "mtime": 1797492297.5500135,
+    "seen": 1797492464.5329754,
+    "ast_hash": "100e2eaf3fcf97c7886a6670aaefb689",
     "semantic_hash": ""
   },
   "completions/awsp.bash": {
-    "mtime": 1797475273.825594,
-    "seen": 1797475281.526999,
+    "mtime": 1797492081.3509545,
+    "seen": 1797492464.5329776,
     "ast_hash": "e75ce4edb1bd8dde8168e4000e446c51",
     "semantic_hash": ""
   },
   "completions/awsp.completion.ps1": {
-    "mtime": 1797475273.827594,
-    "seen": 1797475281.5270028,
+    "mtime": 1797492081.3529546,
+    "seen": 1797492464.5329797,
     "ast_hash": "c187d95280d38c4036cefd8b1cb11920",
     "semantic_hash": ""
   },
@@ -174,21 +174,21 @@
     "semantic_hash": ""
   },
   "packaging/winget/ops4life.awsp.installer.yaml": {
-    "mtime": 1791771268.673164,
-    "seen": 1796800058.1495416,
-    "ast_hash": "eb37c535b48e25adc3d7861655672d0b",
+    "mtime": 1797492436.6258407,
+    "seen": 1797492464.533107,
+    "ast_hash": "cc59b8e4b0bbc03cb4930850aafc9814",
     "semantic_hash": ""
   },
   "packaging/winget/ops4life.awsp.locale.en-US.yaml": {
-    "mtime": 1791771268.673164,
-    "seen": 1796800058.149544,
-    "ast_hash": "cb85447bd76a43e0f1f5bee9ffb8260c",
+    "mtime": 1797492436.6278408,
+    "seen": 1797492464.533109,
+    "ast_hash": "7022357f774f7e56085e8c6a4076b854",
     "semantic_hash": ""
   },
   "packaging/winget/ops4life.awsp.yaml": {
-    "mtime": 1791771268.673164,
-    "seen": 1796800058.1495461,
-    "ast_hash": "f9b685bddaa2a6165d3dfe7616f96165",
+    "mtime": 1797492436.6258407,
+    "seen": 1797492464.5331113,
+    "ast_hash": "29e76b0678535358653c13664629eef3",
     "semantic_hash": ""
   },
   "scripts/build-release.sh": {
@@ -228,8 +228,8 @@
     "semantic_hash": ""
   },
   "tests/awsp.Tests.ps1": {
-    "mtime": 1797475273.8365943,
-    "seen": 1797475281.5276158,
+    "mtime": 1797492081.3649552,
+    "seen": 1797492464.5332787,
     "ast_hash": "0a45bed6ef66cf08c51d946f7dc02380",
     "semantic_hash": ""
   },
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "tests/fixtures/mock-aws.ps1": {
-    "mtime": 1797475273.8365943,
-    "seen": 1797475281.527675,
+    "mtime": 1797492081.3669553,
+    "seen": 1797492464.5333166,
     "ast_hash": "d4f5b29d3469b982008316ca9bdf04e2",
     "semantic_hash": ""
   },
@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1794023568.1860626,
-    "seen": 1796800058.1495943,
-    "ast_hash": "f27678c84a634fd01df3e94151f9dfb9",
+    "mtime": 1797492297.5490134,
+    "seen": 1797492464.5336068,
+    "ast_hash": "94b102bfed3a791337b17c48707eec03",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -318,8 +318,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797475273.8195937,
-    "seen": 1797475281.528227,
+    "mtime": 1797492081.3429542,
+    "seen": 1797492464.5336335,
     "ast_hash": "cd22deca090acb6a3146582618950447",
     "semantic_hash": ""
   },
@@ -336,8 +336,8 @@
     "semantic_hash": ""
   },
   "docs/getting-started/usage.md": {
-    "mtime": 1797475273.829594,
-    "seen": 1797475281.5282977,
+    "mtime": 1797492081.3539548,
+    "seen": 1797492464.5337095,
     "ast_hash": "c6d2bb8044bc49a24626d68725afa8b5",
     "semantic_hash": ""
   },
@@ -423,6 +423,12 @@
     "mtime": 1796800086.6842413,
     "seen": 1796800091.1789517,
     "ast_hash": "646b4181ebd2916a103b28e4842cc938",
+    "semantic_hash": ""
+  },
+  "docs/privacy.md": {
+    "mtime": 1797492436.60684,
+    "seen": 1797492464.5338829,
+    "ast_hash": "341847e2f6243a0329feec2b2a0d15be",
     "semantic_hash": ""
   }
 }

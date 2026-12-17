@@ -66,6 +66,7 @@ Options:
   -r, --remove       Remove a profile (prompts for selection if omitted)
   -m, --modify       Modify/reconfigure an existing profile (prompts if omitted)
   -L, --login        Force "aws sso login" for the selected/current profile
+      --device-code  Use the device code flow for SSO login (no local browser)
   -v, --verify       Verify identity via STS (default: auto)
       --no-verify    Do not verify identity
       --json         Output STS identity as JSON instead of table
@@ -297,7 +298,7 @@ function _awsp_remove_section([string]$path, [string]$name, [bool]$isConfig) {
 
 function awsp {
   $ErrorActionPreference = 'Continue'
-  $listOnly = $false; $showCurrent = $false; $forceLogin = $false; $unsetOnly = $false
+  $listOnly = $false; $showCurrent = $false; $forceLogin = $false; $deviceCode = $false; $unsetOnly = $false
   $upgrade = $false; $uninstall = $false; $addProfile = $false; $removeProfile = $false; $modifyProfile = $false
   $verify = 'auto'   # auto|on|off
   $quiet = $false
@@ -325,6 +326,7 @@ function awsp {
       { $_ -cin '-r', '--remove' } { $removeProfile = $true }
       { $_ -cin '-m', '--modify' } { $modifyProfile = $true }
       { $_ -cin '-L', '--login' } { $forceLogin = $true }
+      '--device-code' { $deviceCode = $true }
       { $_ -cin '-v', '--verify' } { $verify = 'on' }
       '--no-verify' { $verify = 'off' }
       '--json' { $outfmt = 'json' }
@@ -448,16 +450,20 @@ function awsp {
 
   # ---------- verify / login logic ----------
   if ($hasAws) {
+    $loginArgs = @('sso', 'login', '--profile', $prof)
+    if ($deviceCode) { $loginArgs += '--use-device-code' }
     if ($forceLogin) {
       if (-not $quiet) { Write-Host "Authenticating SSO for $prof..." }
-      if (-not (_awsp_aws_quiet @('sso', 'login', '--profile', $prof))) {
+      & aws @loginArgs | ForEach-Object { [Console]::Error.WriteLine($_) }
+      if ($LASTEXITCODE -ne 0) {
         Write-Host 'SSO login failed.'; $global:LASTEXITCODE = 1; return
       }
     }
     if ($verify -ne 'off') {
       if (-not (_awsp_aws_quiet @('sts', 'get-caller-identity'))) {
         if (-not $quiet) { Write-Host "Authenticating SSO for $prof..." }
-        if (-not (_awsp_aws_quiet @('sso', 'login', '--profile', $prof))) {
+        & aws @loginArgs | ForEach-Object { [Console]::Error.WriteLine($_) }
+        if ($LASTEXITCODE -ne 0) {
           Write-Host 'SSO login failed.'; $global:LASTEXITCODE = 1; return
         }
       }

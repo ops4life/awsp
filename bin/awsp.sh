@@ -186,6 +186,7 @@ awsp() {
   list_only=0
   show_current=0
   force_login=0
+  device_code=""
   unset_only=0
   upgrade=0
   uninstall=0
@@ -216,6 +217,7 @@ Options:
   -r, --remove       Remove a profile (prompts for selection if omitted)
   -m, --modify       Modify/reconfigure an existing profile (prompts if omitted)
   -L, --login        Force "aws sso login" for the selected/current profile
+      --device-code  Use the device code flow for SSO login (no local browser)
   -v, --verify       Verify identity via STS (default: auto)
       --no-verify    Do not verify identity
       --json         Output STS identity as JSON instead of table
@@ -237,6 +239,7 @@ USG
       -r|--remove) remove_profile=1 ;;
       -m|--modify) modify_profile=1 ;;
       -L|--login) force_login=1 ;;
+      --device-code) device_code=1 ;;
       -v|--verify) verify=on ;;
       --no-verify) verify=off ;;
       --json) outfmt=json ;;
@@ -1122,13 +1125,13 @@ USG
 
     if [ "$force_login" -eq 1 ]; then
       if [ "$quiet" -eq 0 ]; then echo "Authenticating SSO for $AWS_PROFILE..."; fi
-      aws sso login --profile "$AWS_PROFILE" >/dev/null 2>&1 || { echo "SSO login failed."; return 1; }
+      aws sso login --profile "$AWS_PROFILE" ${device_code:+--use-device-code} >&2 || { echo "SSO login failed."; return 1; }
     fi
 
     if [ "$do_verify" -eq 1 ]; then
       if ! aws sts get-caller-identity >/dev/null 2>&1; then
         if [ "$quiet" -eq 0 ]; then echo "Authenticating SSO for $AWS_PROFILE..."; fi
-        aws sso login --profile "$AWS_PROFILE" >/dev/null 2>&1 || { echo "SSO login failed."; return 1; }
+        aws sso login --profile "$AWS_PROFILE" ${device_code:+--use-device-code} >&2 || { echo "SSO login failed."; return 1; }
       fi
       if [ "$outfmt" = "json" ]; then
         aws sts get-caller-identity --output json

@@ -28,6 +28,7 @@ _awsp() {
     '--modify[modify an existing profile]' \
     '-L[force sso login]' \
     '--login[force sso login]' \
+    '--device-code[sso login with device code]' \
     '-v[verify via STS]' \
     '--verify[verify via STS]' \
     '--no-verify[disable verify]' \

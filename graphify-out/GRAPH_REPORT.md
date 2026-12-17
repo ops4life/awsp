@@ -1,7 +1,7 @@
 # Graph Report - awsp  (2026-12-17)
 
 ## Corpus Check
-- 69 files · ~42,336 words
+- 69 files · ~42,540 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 17 file(s) not represented in the graph (top: (none) 10, .bats 2, .toml 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e6100869`
+- Built from commit: `fa34f93d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

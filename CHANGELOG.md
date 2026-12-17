@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.16.1](https://github.com/ops4life/awsp/compare/v1.16.0...v1.16.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* show aws sso login output and add --device-code ([#101](https://github.com/ops4life/awsp/issues/101)) ([a297247](https://github.com/ops4life/awsp/commit/a297247a66da46b5d96b2ae312014813ac00e6ae))
+
 # [1.16.0](https://github.com/ops4life/awsp/compare/v1.15.0...v1.16.0) (2026-11-07)
 
 

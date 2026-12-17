@@ -1,7 +1,7 @@
-# Graph Report - awsp  (2026-12-09)
+# Graph Report - awsp  (2026-12-17)
 
 ## Corpus Check
-- 69 files · ~42,303 words
+- 69 files · ~42,455 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 17 file(s) not represented in the graph (top: (none) 10, .bats 2, .toml 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `bd7f4c4f`
+- Built from commit: `84b47bce`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -89,9 +89,9 @@
 3. `GitHub Actions Workflows` - 14 edges
 4. `with` - 14 edges
 5. `with` - 14 edges
-6. `hooks` - 11 edges
-7. `Usage Guide` - 11 edges
-8. `Contributing Guidelines` - 11 edges
+6. `Usage Guide` - 11 edges
+7. `Contributing Guidelines` - 11 edges
+8. `hooks` - 11 edges
 9. `with` - 11 edges
 10. `with` - 10 edges
 

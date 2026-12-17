@@ -225,6 +225,11 @@ Describe 'verify / login flow' {
     $out | Should -Match 'SSO login failed'
   }
 
+  It '--device-code is passed to aws sso login' {
+    awsp dev --login --device-code --no-verify --quiet *>&1 | Out-Null
+    (Get-Content -LiteralPath $env:MOCK_AWS_LOG) | Should -Contain 'sso login --profile dev --use-device-code'
+  }
+
   It '--login forces aws sso login' {
     awsp dev --login --no-verify --quiet *>&1 | Out-Null
     @(@(Get-Content -LiteralPath $env:MOCK_AWS_LOG) -match '^sso login --profile dev$').Count | Should -Be 1

@@ -109,6 +109,7 @@ Options:
   -r, --remove       Remove a profile (prompts for selection if omitted)
   -m, --modify       Modify/reconfigure an existing profile (prompts if omitted)
   -L, --login        Force "aws sso login" for the selected/current profile
+      --device-code  Use the device code flow for SSO login (no local browser)
   -v, --verify       Verify identity via STS (default: auto)
       --no-verify    Do not verify identity
       --json         Output STS identity as JSON instead of table
@@ -219,7 +220,7 @@ aws configure sso
 
 1. **Profile Discovery**: Reads profiles from `aws configure list-profiles` or parses `~/.aws/config` and `~/.aws/credentials`
 2. **Environment Setup**: Exports `AWS_PROFILE` and `AWS_DEFAULT_PROFILE`, clears static credentials
-3. **SSO Auto-Login**: Automatically runs `aws sso login` if credentials are expired (when AWS CLI is available)
+3. **SSO Auto-Login**: Automatically runs `aws sso login` if credentials are expired (when AWS CLI is available). The sign-in URL is shown; use `--device-code` on a machine without a local browser
 4. **Identity Verification**: Optionally verifies your identity via `aws sts get-caller-identity`
 
 ## Sequence Diagram(s)

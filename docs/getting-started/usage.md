@@ -24,6 +24,7 @@ Options:
   -r, --remove       Remove a profile (prompts for selection if omitted)
   -m, --modify       Modify/reconfigure an existing profile (prompts if omitted)
   -L, --login        Force "aws sso login" for the selected/current profile
+      --device-code  Use the device code flow for SSO login (no local browser)
   -v, --verify       Verify identity via STS (default: auto)
       --no-verify    Do not verify identity
       --json         Output STS identity as JSON instead of table
@@ -75,7 +76,13 @@ awsp --unset
 
 ## SSO Auto-Login
 
-When you switch to an SSO profile, awsp automatically detects expired credentials and triggers `aws sso login`.
+When you switch to an SSO profile, awsp automatically detects expired credentials and triggers `aws sso login`. Its output, including the sign-in URL, is shown.
+
+On a machine without a local browser, such as a server over SSH, add `--device-code`:
+
+```bash
+awsp --device-code my-sso-profile
+```
 
 ### Default Behavior (Auto Mode)
 

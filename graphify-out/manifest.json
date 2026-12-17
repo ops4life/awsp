@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/codeql.yaml": {
-    "mtime": 1796800053.8198516,
-    "seen": 1796800058.149486,
-    "ast_hash": "19c9a48876e1866dd1cbfd00c0a91501",
+    "mtime": 1797473120.2692058,
+    "seen": 1797473135.6596088,
+    "ast_hash": "f2a3d968e3dcdb2a523bfcf95b60f2bf",
     "semantic_hash": ""
   },
   ".github/workflows/dependabot-auto-merge.yml": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/deps-review.yaml": {
-    "mtime": 1787025462.9064622,
-    "seen": 1796800058.1494913,
-    "ast_hash": "4e7f8cf030bf8dea92ea8f87f95661c5",
+    "mtime": 1797473120.2722058,
+    "seen": 1797473135.6596458,
+    "ast_hash": "20cb19cd06a28b6c7b371d22d37b4c99",
     "semantic_hash": ""
   },
   ".github/workflows/docs-deploy.yaml": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/lint-pr.yaml": {
-    "mtime": 1787025462.9074624,
-    "seen": 1796800058.1494975,
-    "ast_hash": "e4346bf223f94e1e45c8a592bfa4e75b",
+    "mtime": 1797473120.278206,
+    "seen": 1797473135.6597116,
+    "ast_hash": "5be1534efb4f11cf507480aabe0fedd2",
     "semantic_hash": ""
   },
   ".github/workflows/pre-commit-auto-update.yaml": {
@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/pre-commit-ci.yaml": {
-    "mtime": 1796800053.8208518,
-    "seen": 1796800058.1495025,
-    "ast_hash": "e039cf23d1f89e7307531de1cab9998c",
+    "mtime": 1797473120.2852066,
+    "seen": 1797473135.659747,
+    "ast_hash": "85acf6cc11cc4a6ac00b57efeae10350",
     "semantic_hash": ""
   },
   ".github/workflows/release.yaml": {
@@ -126,26 +126,26 @@
     "semantic_hash": ""
   },
   "bin/awsp.ps1": {
-    "mtime": 1794023568.1870625,
-    "seen": 1796800058.1495235,
+    "mtime": 1797473091.5890012,
+    "seen": 1797473135.660022,
     "ast_hash": "39b9accb1c4ceba458fbeb7ef564f70f",
     "semantic_hash": ""
   },
   "bin/awsp.sh": {
-    "mtime": 1794023568.1870625,
-    "seen": 1796800058.1495264,
+    "mtime": 1797473091.5890012,
+    "seen": 1797473135.6600246,
     "ast_hash": "a9dbce1cc9f8d80e4ed19e161a7b103b",
     "semantic_hash": ""
   },
   "completions/awsp.bash": {
-    "mtime": 1794022978.507361,
-    "seen": 1796800058.149528,
+    "mtime": 1797473091.5890012,
+    "seen": 1797473135.6600268,
     "ast_hash": "13c91db30ee0912d938aaa10b2ca99f0",
     "semantic_hash": ""
   },
   "completions/awsp.completion.ps1": {
-    "mtime": 1794022978.507361,
-    "seen": 1796800058.1495304,
+    "mtime": 1797473091.5890012,
+    "seen": 1797473135.660029,
     "ast_hash": "0e3f32f3906b2aaf3894a184bfa32799",
     "semantic_hash": ""
   },
@@ -228,8 +228,8 @@
     "semantic_hash": ""
   },
   "tests/awsp.Tests.ps1": {
-    "mtime": 1794021967.1280124,
-    "seen": 1796800058.149562,
+    "mtime": 1797473091.5970016,
+    "seen": 1797473135.6605854,
     "ast_hash": "5a4a8feb47019188bdca77161c9bc03d",
     "semantic_hash": ""
   },
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "tests/fixtures/mock-aws.ps1": {
-    "mtime": 1791533308.7430823,
-    "seen": 1796800058.1495667,
+    "mtime": 1797473091.5980015,
+    "seen": 1797473135.660625,
     "ast_hash": "0ae90ec0620f5f3e760cad5d225da94a",
     "semantic_hash": ""
   },
@@ -318,8 +318,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794023910.388386,
-    "seen": 1796800058.1495988,
+    "mtime": 1797473091.5880013,
+    "seen": 1797473135.6612637,
     "ast_hash": "4ce76065148616953ab22ad1fdd12ae8",
     "semantic_hash": ""
   },
@@ -336,8 +336,8 @@
     "semantic_hash": ""
   },
   "docs/getting-started/usage.md": {
-    "mtime": 1794022978.507361,
-    "seen": 1796800058.1496058,
+    "mtime": 1797473091.5900013,
+    "seen": 1797473135.661331,
     "ast_hash": "e04de89320ebdb7cb909f7a16d1b8c90",
     "semantic_hash": ""
   },
